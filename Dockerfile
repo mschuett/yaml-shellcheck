@@ -1,4 +1,4 @@
-FROM koalaman/shellcheck:v0.11.0 AS src
+FROM koalaman/shellcheck:v0.12.0 AS src
 FROM python:3.15-slim AS base
 
 WORKDIR /app
